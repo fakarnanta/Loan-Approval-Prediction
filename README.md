@@ -1,5 +1,13 @@
 # Loan Approval Prediction: Minimizing Credit Risk with SVM
 
+[![Power BI](https://img.shields.io/badge/Power%20BI-Interactive%20Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/groups/me/reports/a625b846-7039-4f0f-83a9-b1df065857b6/264c4f672fd45bf90716?experience=power-bi)
+
+![finance_loan_prediction_page-0001](https://github.com/user-attachments/assets/a1522057-3c88-4806-ac61-153ca470fb23)
+
+![finance_loan_prediction_page-0002](https://github.com/user-attachments/assets/65f3ff14-8205-4500-8fcf-543eeca7f6c6)
+
+![finance_loan_prediction_page-0003](https://github.com/user-attachments/assets/578e916f-2051-4f25-ab47-7cbd730f901d)
+
 ## Executive Summary
 This project aims to optimize the bank's loan approval process by developing a machine learning model to predict credit risk. By analyzing applicant profiles, the model identifies high-risk customers to prevent Non-Performing Loans (NPL) while ensuring legitimate borrowers are not turned away.
 
